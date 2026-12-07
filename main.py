@@ -91,7 +91,7 @@ def show_about():
         "About Us",
         f"{APP_NAME}\n"
         f"Version: {APP_VERSION}\n\n"
-        "Developed by YOUR NAME\n"
+        "Developed by Sepanta.M\n"
         "All Rights Reserved."
     )
 
@@ -155,7 +155,7 @@ about_button.pack(pady=10)
 
 copyright_label = ctk.CTkLabel(
     app,
-    text="© 2026 YOUR BRAND. All Rights Reserved.",
+    text="© 2026 RedCrow. All Rights Reserved.",
     font=("Segoe UI", 10),
     text_color="gray"
 )
